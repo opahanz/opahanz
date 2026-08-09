@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+## I'm Faith Opafola, a CS major at Northwestern.
+## My main tech stack is Java, Python, Git/GitHub, NumPy, Pandas, Matplotlib, and MATLAB
 <!--
 **opahanz/opahanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
